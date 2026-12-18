@@ -1,0 +1,18 @@
+{
+  "name": "twofold-ledger",
+  "version": "1.6.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "test": "node --test tests/*.test.js",
+    "db:local": "wrangler d1 migrations apply twofold --local",
+    "db:remote": "wrangler d1 migrations apply twofold --remote",
+    "deploy": "wrangler deploy",
+    "setup:login": "node configure-login.mjs",
+    "preview:build": "node build-preview.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
