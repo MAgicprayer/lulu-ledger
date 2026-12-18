@@ -1,0 +1,5 @@
+APP_ORIGIN=http://localhost:8787
+ALLOWED_EMAILS=alice@twofold.test,bob@twofold.test
+AUTH_MODE=password
+LOCAL_DEV=true
+# Run node configure-login.mjs and load the generated secrets; no passwords belong in this example.
