@@ -1,0 +1,15 @@
+node_modules/
+.wrangler/
+.dev.vars
+.DS_Store
+*.sqlite*
+
+.local/
+
+.env
+.env.*
+!.env.example
+*.log
+*.db
+*.db-*
+backups/
